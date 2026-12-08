@@ -527,7 +527,6 @@ var listedBuildings1230385036 = [
 [57.5231119987, -4.0109704977, "LB1710", "CROY PARISH CHURCH OF SCOTLAND, WATCH-HOUSE AND BURIAL GROUND", "B", "Tue, 05 Oct 1971", "https://portal.historicenvironment.scot/designation/LB1710"],
 [57.5228968183, -4.0109419487, "LB1710", "CROY PARISH CHURCH OF SCOTLAND, WATCH-HOUSE AND BURIAL GROUND", "B", "Tue, 05 Oct 1971", "https://portal.historicenvironment.scot/designation/LB1710"],
 [57.5247423424, -4.0112773909, "LB1711", "CROY CHURCH OF SCOTLAND PARISH MANSE", "B", "Thu, 17 Apr 1986", "https://portal.historicenvironment.scot/designation/LB1711"],
-[57.4777693701, -4.0946118073, "LB1712", "CULLODEN BATTLEFIELD, OLD LEANACH FARMHOUSE", "B", "Tue, 05 Oct 1971", "https://portal.historicenvironment.scot/designation/LB1712"],
 [57.5082660763, -4.040251936, "LB1713", "DALCROSS CASTLE AND GARDEN WALL", "A", "Tue, 05 Oct 1971", "https://portal.historicenvironment.scot/designation/LB1713"],
 [57.5090257378, -4.0416131787, "LB1714", "DALCROSS CASTLE, ENTRANCE ARCH AND GATE LODGE", "C", "Thu, 17 Apr 1986", "https://portal.historicenvironment.scot/designation/LB1714"],
 [57.4498905879, -4.1058175075, "LB1715", "DALTULLICH MAINS HOUSE", "B", "Thu, 17 Apr 1986", "https://portal.historicenvironment.scot/designation/LB1715"],
