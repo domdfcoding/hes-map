@@ -667,7 +667,6 @@ var listedBuildings2606292287 = [
 [58.8341831682, -3.2083505761, "LB48353", "FORMER GAS DECONTAMINATION STATION BUILDING, LYNESS, HOY", "C", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48353"],
 [58.8320679549, -3.2059556818, "LB48354", "WALLS (HOY), LYNESS, HAYBRAKE, GRANARY", "B", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48354"],
 [58.8325177736, -3.2068374607, "LB48355", "WALLS (HOY), LYNESS, MILESONE TO WEST OF HAYBRAKE", "C", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48355"],
-[58.8310766636, -3.1995639763, "LB48356", "FORMER FIRST WORLD WAR PARAVANE SHED / SECOND WORLD WAR ROYAL NAVAL RECREATION CENTRE, LYNESS, HOY", "A", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48356"],
 [58.8350066468, -3.1970838728, "LB48357", "ROMNEY HUT, LYNESS, HOY", "C", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48357"],
 [58.8719881529, -3.2366366156, "LB48358", "WALLS (HOY), MILESTONE TO WEST OF LYRAWA BAY", "C", "Thu, 31 Jan 2002", "https://portal.historicenvironment.scot/designation/LB48358"],
 [58.7855095891, -3.2639030504, "LB48359", "WALLS (HOY), MELSETTER HOUSE, CHAPEL", "A", "Wed, 08 Dec 1971", "https://portal.historicenvironment.scot/designation/LB48359"],
